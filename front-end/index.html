@@ -3,120 +3,502 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <script>document.documentElement.classList.add('js');</script>
+
+    <title>Mark Jefferson Baccay — Front-End Developer &amp; BSIT Student</title>
+    <meta name="description" content="Portfolio of Mark Jefferson Baccay, a BS Information Technology student and front-end developer building clean, responsive, and interactive web experiences.">
+    <meta name="author" content="Mark Jefferson Baccay">
+    <meta name="theme-color" content="#F5EFE5">
+
+    <!-- After deployment, point canonical, og:url, and og:image at your live domain. -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mark Jefferson Baccay — Clean interfaces. Useful systems.">
+    <meta property="og:description" content="Front-end developer and BS Information Technology student building responsive, interactive web experiences.">
+    <meta property="og:image" content="pictures/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mark Jefferson Baccay — Clean interfaces. Useful systems.">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mark Jefferson Baccay — Clean interfaces. Useful systems.">
+    <meta name="twitter:description" content="Front-end developer and BS Information Technology student building responsive, interactive web experiences.">
+    <meta name="twitter:image" content="pictures/og-image.jpg">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="pictures/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="pictures/apple-touch-icon.png">
+
+    <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mark Jefferson Baccay",
+        "jobTitle": "Information Technology Student · Front-End Developer",
+        "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Pambayang Dalubhasaan ng Marilao"
+        },
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "jQuery", "Responsive Web Design", "Web Development"],
+        "sameAs": ["https://github.com/majeeii"]
+    }
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header class="navbar">
-        <div class="logo">MJB</div>
-        <nav>
-            <ul>
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#others">Others</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="MJB — home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" focusable="false">
+                        <path d="M15 45V21l14 14 14-14v24" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="48" cy="45" r="4" fill="#D9A45E"/>
+                    </svg>
+                </span>
+                <span class="brand-text" aria-hidden="true">MJB<span class="brand-dot">.</span></span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+                <span class="nav-toggle-box" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="#work">Work</a></li>
+                    <li><a class="nav-link" href="#about">About</a></li>
+                    <li><a class="nav-link" href="#toolkit">Toolkit</a></li>
+                </ul>
+                <a class="nav-cta" href="#contact">
+                    Let's talk
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M8 7h9v9"/>
+                    </svg>
+                </a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section id="hero" class="hero-section">
-            <h1>Hello, I'm Mark Jefferson Baccay.</h1>
-            <p>Welcome to my digital space.</p>
-            <a href="#projects" class="btn">View My Projects</a>
-        </section>
+    <main id="main-content">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow" data-reveal>
+                            <span class="eyebrow-dot" aria-hidden="true"></span>
+                            Front-end developer · BSIT student
+                        </p>
+                        <h1 id="hero-title" data-reveal style="--reveal-delay: 70ms">
+                            Clean interfaces.<br>
+                            <em>Useful</em> systems.
+                        </h1>
+                        <p class="hero-lead" data-reveal style="--reveal-delay: 140ms">
+                            I'm <strong>Mark Jefferson Baccay</strong>, an Information Technology student at Pambayang Dalubhasaan ng Marilao. I turn what I learn into responsive, interactive web experiences that are clear to use and easy to understand.
+                        </p>
+                        <div class="hero-actions" data-reveal style="--reveal-delay: 210ms">
+                            <a class="btn btn--primary" href="#work">
+                                View selected work
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 5v14M6 13l6 6 6-6"/>
+                                </svg>
+                            </a>
+                            <a class="btn btn--ghost" href="#contact">
+                                Get in touch
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17 17 7M8 7h9v9"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
 
-        <section id="about" class="content-section">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <div class="placeholder-image">
-                    <img src="pictures/myPic.png" alt="Portrait of Mark Jefferson Baccay" loading="lazy">
+                    <div class="hero-visual" data-reveal style="--reveal-delay: 160ms">
+                        <div class="portrait-stage">
+                            <div class="portrait-arch">
+                                <img
+                                    src="pictures/portrait-960.webp"
+                                    srcset="pictures/portrait-640.webp 640w, pictures/portrait-960.webp 960w"
+                                    sizes="(max-width: 900px) 300px, 470px"
+                                    width="960"
+                                    height="960"
+                                    alt="Portrait of Mark Jefferson Baccay"
+                                    fetchpriority="high"
+                                    decoding="async"
+                                >
+                            </div>
+                            <div class="hero-note">
+                                <span class="hero-note-label">Currently studying</span>
+                                <span class="hero-note-value">BS Information Technology</span>
+                            </div>
+                            <svg class="hero-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                                <path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/>
+                            </svg>
+                        </div>
+                    </div>
                 </div>
-                <p>I'm currently studying at Pambayang Dalubhasaan ng Marilao, creating functional web development and information systems. I enjoy building things, user-friendly interfaces and organizing data efficiently.</p>
-            </div>
-            
-        </section>
 
-        <section id="projects" class="content-section bg-light">
-            <h2>Selected Projects</h2>
-            <div class="project-grid">
-                <div class="project-card">
-                    <a class="project-thumb" href="Midterm_Act3/Home.html" aria-label="Open My Personal Website">
-                        <img src="pictures/thumbnail-midterm3.png" alt="Preview of My Personal Website" loading="lazy">
-                    </a>
-                    <div class="project-card-body">
-                        <h3>My Personal Website</h3>
-                        <a class="project-link" href="Midterm_Act3/Home.html">View Project <span class="project-arrow" aria-hidden="true">&rarr;</span></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a class="project-thumb" href="Finals__Act1/Baccay_ACT1_FINAL.html" aria-label="Open Introduction to DOM">
-                        <img src="pictures/thumbnail-finals1.png" alt="Preview of Introduction to DOM" loading="lazy">
-                    </a>
-                    <div class="project-card-body">
-                        <h3>Introduction to DOM</h3>
-                        <a class="project-link" href="Finals__Act1/Baccay_ACT1_FINAL.html">View Project <span class="project-arrow" aria-hidden="true">&rarr;</span></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a class="project-thumb" href="Baccay_practice_finals/index.html" aria-label="Open Baccay Practice Finals">
-                        <img src="pictures/thumbnail-baccay-practice.svg" alt="Preview of Baccay Practice Finals" loading="lazy">
-                    </a>
-                    <div class="project-card-body">
-                        <h3>JavaScript Promise</h3>
-                        <a class="project-link" href="Baccay_practice_finals/index.html">View Project <span class="project-arrow" aria-hidden="true">&rarr;</span></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a class="project-thumb" href="Finals_Act3/index.html" aria-label="Open Introduction to jQuery">
-                        <img src="pictures/reserbe.png" alt="Preview of Introduction to jQuery" loading="lazy">
-                    </a>
-                    <div class="project-card-body">
-                        <h3>Introduction to jQuery</h3>
-                        <a class="project-link" href="Finals_Act3/index.html">View Project <span class="project-arrow" aria-hidden="true">&rarr;</span></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <a class="project-thumb" href="Finals_Act3/activity.html" aria-label="Open Introduction to jQuery">
-                        <img src="pictures/thumbnail-finals3.png" alt="Preview of Introduction to jQuery" loading="lazy">
-                    </a>
-                    <div class="project-card-body">
-                        <h3>Student Info using jQuery</h3>
-                        <a class="project-link" href="Finals_Act3/activity.html">View Project <span class="project-arrow" aria-hidden="true">&rarr;</span></a>
-                    </div>
-                </div>
-            </div>
-        </section> 
-    </main>
-
- <footer id="others" class="site-footer">
-        <div class="footer-container">
-            <div class="footer-section about">
-                <h4>About this page</h4>
-                <p>Building clean, responsive user interfaces and focusing on efficient data organization. Dedicated to structured, functional web development.</p>
-            </div>
-            
-            <div class="footer-section contact">
-                <h4>Contact</h4>
-                <p>Email: baccaymarkjefferson.pdm@gmail.com</p>
-            </div>
-            
-            <div class="footer-section socials">
-                <h4>Socials</h4>
-                <ul>
-                    <li><a href="https://github.com/" target="_blank">GitHub</a></li>
-                    <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
-                    <li><a href="https://www.Instagram.com/" target="_blank">Instagram</a></li>
+                <ul class="focus-strip" aria-label="Areas of focus" data-reveal style="--reveal-delay: 260ms">
+                    <li><span>01</span>Responsive interfaces</li>
+                    <li><span>02</span>Interactive JavaScript</li>
+                    <li><span>03</span>Organized information</li>
                 </ul>
             </div>
-        </div>
-        
-        <div class="footer-bottom">
-            <p>&copy; 2026 MjBaccay. All rights reserved.</p>
-        </div>
-    </footer>
+        </section>
 
-    <script src="script.js"></script>
+        <section class="section work" id="work" aria-labelledby="work-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <div>
+                        <p class="section-label">01 / Selected work</p>
+                        <h2 class="section-title" id="work-title">Work I've built <em>while learning.</em></h2>
+                    </div>
+                    <p class="section-intro">Five coursework projects, from my first multi-page site to interactive pages built with vanilla JavaScript and jQuery.</p>
+                </div>
+
+                <div class="projects-grid" data-reveal>
+                    <article class="project-card project-card--featured">
+                        <div class="project-media">
+                            <div class="browser-bar" aria-hidden="true">
+                                <span class="browser-dots"><span></span><span></span><span></span></span>
+                                <span class="browser-url">midterm-act3/home.html</span>
+                            </div>
+                            <div class="project-thumb">
+                                <img src="pictures/work/personal-website.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Home page of My Personal Website with a red header, yellow navigation bar, and gray content panels.">
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-kicker">HTML &amp; CSS · Multi-page</p>
+                            <h3 class="project-title">My Personal Website</h3>
+                            <p class="project-desc">A multi-page personal site with Home, Registration, Grades, and About pages, built to practice semantic HTML, page structure, and consistent styling.</p>
+                            <ul class="tag-list" aria-label="Technologies used">
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>Multi-page</li>
+                            </ul>
+                            <a class="project-link" href="Midterm_Act3/Home.html" aria-label="View project: My Personal Website">
+                                <span>View project</span>
+                                <span class="project-arrow" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M7 17 17 7M8 7h9v9"/>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-card--featured">
+                        <div class="project-media">
+                            <div class="browser-bar" aria-hidden="true">
+                                <span class="browser-dots"><span></span><span></span><span></span></span>
+                                <span class="browser-url">finals-act1/baccay_act1_final.html</span>
+                            </div>
+                            <div class="project-thumb">
+                                <img src="pictures/work/intro-to-dom.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Student profile card with a cartoon avatar on a cream panel, above Click and Double click buttons.">
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-kicker">JavaScript · DOM</p>
+                            <h3 class="project-title">Introduction to DOM</h3>
+                            <p class="project-desc">An interactive student profile that updates its greeting, colors, and messages through click, double-click, and hover events.</p>
+                            <ul class="tag-list" aria-label="Technologies used">
+                                <li>JavaScript</li>
+                                <li>DOM</li>
+                                <li>Events</li>
+                            </ul>
+                            <a class="project-link" href="Finals__Act1/Baccay_ACT1_FINAL.html" aria-label="View project: Introduction to DOM">
+                                <span>View project</span>
+                                <span class="project-arrow" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M7 17 17 7M8 7h9v9"/>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-media">
+                            <div class="browser-bar" aria-hidden="true">
+                                <span class="browser-dots"><span></span><span></span><span></span></span>
+                                <span class="browser-url">baccay-practice-finals/index.html</span>
+                            </div>
+                            <div class="project-thumb">
+                                <img src="pictures/work/js-promises.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Tan JavaScript Discussion card with two navy buttons and a Waiting message.">
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-kicker">JavaScript · Async</p>
+                            <h3 class="project-title">JavaScript Promises Practice</h3>
+                            <p class="project-desc">A small interactive demo that moves through loading states with timers and chained Promises, ending with a delayed welcome message.</p>
+                            <ul class="tag-list" aria-label="Technologies used">
+                                <li>JavaScript</li>
+                                <li>Promises</li>
+                                <li>Timers</li>
+                            </ul>
+                            <a class="project-link" href="Baccay_practice_finals/index.html" aria-label="View project: JavaScript Promises Practice">
+                                <span>View project</span>
+                                <span class="project-arrow" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M7 17 17 7M8 7h9v9"/>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-media">
+                            <div class="browser-bar" aria-hidden="true">
+                                <span class="browser-dots"><span></span><span></span><span></span></span>
+                                <span class="browser-url">finals-act3/index.html</span>
+                            </div>
+                            <div class="project-thumb">
+                                <img src="pictures/work/intro-to-jquery.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Pink interactive panel filled with buttons, a course selector, and a striped sample table.">
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-kicker">jQuery · Selectors &amp; events</p>
+                            <h3 class="project-title">Introduction to jQuery</h3>
+                            <p class="project-desc">A jQuery playground for changing text, colors, input styles, button states, and table rows through selectors, events, and effects.</p>
+                            <ul class="tag-list" aria-label="Technologies used">
+                                <li>jQuery</li>
+                                <li>DOM</li>
+                                <li>Effects</li>
+                            </ul>
+                            <a class="project-link" href="Finals_Act3/index.html" aria-label="View project: Introduction to jQuery">
+                                <span>View project</span>
+                                <span class="project-arrow" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M7 17 17 7M8 7h9v9"/>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-media">
+                            <div class="browser-bar" aria-hidden="true">
+                                <span class="browser-dots"><span></span><span></span><span></span></span>
+                                <span class="browser-url">finals-act3/activity.html</span>
+                            </div>
+                            <div class="project-thumb">
+                                <img src="pictures/work/student-info-jquery.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Interactive profile page showing student information, control buttons, and a course selector.">
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-kicker">jQuery · Interactive UI</p>
+                            <h3 class="project-title">Student Info with jQuery</h3>
+                            <p class="project-desc">An interactive student information panel with show-and-hide controls, a course selector that updates the student record, and table color toggles.</p>
+                            <ul class="tag-list" aria-label="Technologies used">
+                                <li>jQuery</li>
+                                <li>Events</li>
+                                <li>UI</li>
+                            </ul>
+                            <a class="project-link" href="Finals_Act3/activity.html" aria-label="View project: Student Info with jQuery">
+                                <span>View project</span>
+                                <span class="project-arrow" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M7 17 17 7M8 7h9v9"/>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="work-note" data-reveal>
+                    These are BSIT coursework projects.
+                    <a href="https://github.com/majeeii/My-Portfolio" target="_blank" rel="noopener noreferrer">
+                        Browse the source on GitHub
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 17 17 7M8 7h9v9"/>
+                        </svg>
+                    </a>
+                </p>
+            </div>
+        </section>
+
+        <section class="section about" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-panel" data-reveal>
+                    <div class="about-copy">
+                        <p class="section-label">02 / About me</p>
+                        <h2 class="section-title" id="about-title">A student who likes making things <em>work well.</em></h2>
+                        <div class="about-text">
+                            <p>I'm Mark Jefferson Baccay, a BS Information Technology student at Pambayang Dalubhasaan ng Marilao. My interest sits where clean interface design meets organized information — making pages that look good, behave predictably, and are easy to use.</p>
+                            <p>Most of what I know so far comes from building class projects: multi-page sites with HTML and CSS, interactive pages with vanilla JavaScript, and DOM-heavy exercises with jQuery. I like the process of taking a plain requirement and turning it into something people can actually click through.</p>
+                            <p>Right now I'm continuing to strengthen my JavaScript fundamentals and responsive layout skills, one small project at a time.</p>
+                        </div>
+                    </div>
+
+                    <aside class="facts-card" aria-label="Quick facts">
+                        <div class="facts-head">
+                            <span class="facts-label">Quick facts</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                                <path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/>
+                            </svg>
+                        </div>
+                        <dl class="facts-list">
+                            <div>
+                                <dt>Education</dt>
+                                <dd>BS Information Technology<br><span>Pambayang Dalubhasaan ng Marilao</span></dd>
+                            </div>
+                            <div>
+                                <dt>Focus</dt>
+                                <dd>Front-end development &amp; information systems</dd>
+                            </div>
+                            <div>
+                                <dt>Core stack</dt>
+                                <dd>HTML · CSS · JavaScript · jQuery</dd>
+                            </div>
+                            <div>
+                                <dt>Approach</dt>
+                                <dd>Clear layouts, interactive details, organized data</dd>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section toolkit" id="toolkit" aria-labelledby="toolkit-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <div>
+                        <p class="section-label">03 / Toolkit</p>
+                        <h2 class="section-title" id="toolkit-title">The tools behind <em>the work.</em></h2>
+                    </div>
+                    <p class="section-intro">What I'm using right now to structure pages, add interaction, and keep projects organized.</p>
+                </div>
+
+                <div class="toolkit-grid" data-reveal>
+                    <article class="tool-group">
+                        <div class="tool-head">
+                            <span class="tool-num" aria-hidden="true">A</span>
+                            <h3>Markup &amp; styling</h3>
+                        </div>
+                        <ul class="tool-list">
+                            <li>Semantic HTML5</li>
+                            <li>CSS3 &amp; custom properties</li>
+                            <li>Flexbox &amp; CSS Grid</li>
+                            <li>Responsive layouts</li>
+                        </ul>
+                    </article>
+
+                    <article class="tool-group">
+                        <div class="tool-head">
+                            <span class="tool-num" aria-hidden="true">B</span>
+                            <h3>JavaScript</h3>
+                        </div>
+                        <ul class="tool-list">
+                            <li>DOM manipulation</li>
+                            <li>Events &amp; handlers</li>
+                            <li>Promises &amp; async flows</li>
+                            <li>Dynamic content updates</li>
+                        </ul>
+                    </article>
+
+                    <article class="tool-group">
+                        <div class="tool-head">
+                            <span class="tool-num" aria-hidden="true">C</span>
+                            <h3>jQuery</h3>
+                        </div>
+                        <ul class="tool-list">
+                            <li>Selectors &amp; traversal</li>
+                            <li>Event methods</li>
+                            <li>Effects &amp; show/hide</li>
+                            <li>DOM &amp; style updates</li>
+                        </ul>
+                    </article>
+
+                    <article class="tool-group">
+                        <div class="tool-head">
+                            <span class="tool-num" aria-hidden="true">D</span>
+                            <h3>Workflow</h3>
+                        </div>
+                        <ul class="tool-list">
+                            <li>Git &amp; GitHub</li>
+                            <li>VS Code</li>
+                            <li>Chrome DevTools</li>
+                            <li>Multi-page structure</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="closing">
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="contact-copy" data-reveal>
+                    <p class="section-label section-label--light">04 / Contact</p>
+                    <h2 class="contact-title" id="contact-title">Let's build something <em>useful.</em></h2>
+                </div>
+
+                <div class="contact-side" data-reveal style="--reveal-delay: 90ms">
+                    <p>Have a question, a project idea, or just want to connect? My inbox is open — I'd be glad to hear from you.</p>
+                    <div class="contact-actions">
+                        <a class="btn btn--light" href="mailto:baccaymarkjefferson.pdm@gmail.com">
+                            Email me
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17 17 7M8 7h9v9"/>
+                            </svg>
+                        </a>
+                        <button class="copy-btn" type="button" data-copy="baccaymarkjefferson.pdm@gmail.com" hidden>
+                            <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="9" y="9" width="11" height="11" rx="2"/>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                            </svg>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m5 12 4.5 4.5L19 7"/>
+                            </svg>
+                            <span class="copy-label">Copy email</span>
+                        </button>
+                    </div>
+                    <p class="copy-status" role="status" aria-live="polite"></p>
+
+                    <div class="contact-meta">
+                        <a href="https://github.com/majeeii" target="_blank" rel="noopener noreferrer">
+                            GitHub
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17 17 7M8 7h9v9"/>
+                            </svg>
+                        </a>
+                        <span class="meta-sep" aria-hidden="true">·</span>
+                        <span>Pambayang Dalubhasaan ng Marilao</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <a class="brand brand--footer" href="#home" aria-label="MJB — back to top">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" focusable="false">
+                            <path d="M15 45V21l14 14 14-14v24" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="48" cy="45" r="4" fill="#D9A45E"/>
+                        </svg>
+                    </span>
+                    <span class="brand-text" aria-hidden="true">MJB<span class="brand-dot">.</span></span>
+                </a>
+                <p class="footer-copy">&copy; 2026 Mark Jefferson Baccay. Built with HTML, CSS &amp; JavaScript.</p>
+                <a class="back-to-top" href="#home">
+                    Back to top
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 19V5M6 11l6-6 6 6"/>
+                    </svg>
+                </a>
+            </div>
+        </footer>
+    </div>
 </body>
 </html>
